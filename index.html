@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruta de Desarrollo del Proyecto Turistea</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        /* Colores de la marca Turistea del documento */
+        :root {
+            --turistea-magenta: #E5007E; /* Magenta */
+            --turistea-naranja: #F37021; /* Naranja */
+            --turistea-turquesa: #00A99D; /* Turquesa */
+            --turistea-dorado: #A98328;  /* Dorado Ocre */
+        }
+        .bg-turistea-magenta { background-color: var(--turistea-magenta); }
+        .bg-turistea-naranja { background-color: var(--turistea-naranja); }
+        .bg-turistea-turquesa { background-color: var(--turistea-turquesa); }
+        .bg-turistea-dorado { background-color: var(--turistea-dorado); }
+        .text-turistea-dorado { color: var(--turistea-dorado); }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -1px;
+            top: 2rem;
+            bottom: -2rem;
+            width: 2px;
+            background-color: #e5e7eb; /* gray-200 */
+        }
+        .timeline-item:last-child::before {
+            display: none;
+        }
+        .phase-icon {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .phase-icon:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Encabezado -->
+    <header class="bg-white shadow-md p-6">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl font-black text-turistea-dorado tracking-tight">TURISTEA</h1>
+            <p class="text-xl font-bold text-gray-700 mt-1">Nuestra Ruta de Desarrollo del Proyecto</p>
+            <p class="text-md text-gray-500 max-w-3xl mx-auto mt-2">¡Equipo, este es nuestro mapa para transformar El Rincón y crear un modelo de turismo regenerativo que inspire a toda Colombia!</p>
+        </div>
+    </header>
+
+    <!-- Sección de Filosofía -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Nuestra Filosofía: El Ciclo Regenerativo</h2>
+            <div class="flex justify-center">
+                 <svg class="w-16 h-16 text-turistea-turquesa" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+            </div>
+            <p class="max-w-3xl mx-auto mt-4 text-lg leading-relaxed">
+                Recordemos siempre nuestro <strong>porqué</strong>. No somos un proyecto turístico tradicional; somos un motor de regeneración cultural y social. Cada decisión que tomemos debe alimentar este ciclo virtuoso.
+            </p>
+            <div class="grid md:grid-cols-3 gap-8 mt-10 max-w-5xl mx-auto">
+                <div class="bg-gray-100 p-6 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-xl text-turistea-naranja">1. Oferta Cultural Auténtica</h3>
+                    <p class="mt-2">A través de la co-creación con la comunidad, desarrollamos experiencias artísticas únicas.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-xl text-turistea-magenta">2. Demanda con Propósito</h3>
+                    <p class="mt-2">Atraemos a viajeros que buscan conexión y transformación, no solo un destino.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-xl text-turistea-turquesa">3. Reinversión y Empoderamiento</h3>
+                    <p class="mt-2">Los ingresos se reinvierten en la comunidad, financiando más arte, cultura y desarrollo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Línea de Tiempo de Fases -->
+    <main class="container mx-auto p-6 md:p-12">
+        <div class="relative">
+            <!-- Fase I -->
+            <div class="timeline-item relative md:grid md:grid-cols-12 mb-16">
+                <div class="md:col-span-4 flex justify-center items-start">
+                    <div class="phase-icon w-48 h-48 bg-turistea-turquesa text-white rounded-full flex flex-col justify-center items-center text-center p-4 shadow-lg">
+                        <span class="text-5xl font-black">I</span>
+                        <span class="font-bold text-lg mt-1">Sembrando el Terreno</span>
+                        <span class="text-2xl mt-2">🌱</span>
+                    </div>
+                </div>
+                <div class="md:col-span-8 p-6 bg-white rounded-xl shadow-lg border border-gray-200 mt-6 md:mt-0">
+                    <h3 class="text-2xl font-bold text-turistea-turquesa mb-3">Objetivo: Construir Confianza y Co-crear</h3>
+                    <p class="mb-6">Esta es la base de todo. Sin la comunidad, no hay proyecto. Nuestro primer paso es escuchar, conectar y construir juntos.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Actividades Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Diagnóstico Participativo (encuentros, cartografía colectiva).</li>
+                                <li>Lanzamiento de talleres de formación artística <strong>remunerados</strong>.</li>
+                                <li>Co-creación de la primera experiencia inmersiva piloto.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Entregables Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Cohorte de artistas comunitarios formados y empoderados.</li>
+                                <li>Primera experiencia artística piloto desarrollada.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fase II -->
+            <div class="timeline-item relative md:grid md:grid-cols-12 mb-16">
+                <div class="md:col-span-4 flex justify-center items-start">
+                     <div class="phase-icon w-48 h-48 bg-turistea-naranja text-white rounded-full flex flex-col justify-center items-center text-center p-4 shadow-lg">
+                        <span class="text-5xl font-black">II</span>
+                        <span class="font-bold text-lg mt-1">Lanzamiento y Validación</span>
+                        <span class="text-2xl mt-2">🚀</span>
+                    </div>
+                </div>
+                <div class="md:col-span-8 p-6 bg-white rounded-xl shadow-lg border border-gray-200 mt-6 md:mt-0">
+                    <h3 class="text-2xl font-bold text-turistea-naranja mb-3">Objetivo: Validar Demanda y Presencia Digital</h3>
+                    <p class="mb-6">Es hora de probar nuestro modelo. Aquí es donde la comunidad ve el primer retorno y nosotros aprendemos del mercado.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Actividades Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Comercialización de experiencias piloto a nuestro nicho.</li>
+                                <li>Lanzamiento del sitio web como diario de campo transparente.</li>
+                                <li>Campaña de Crowdfunding piloto (Meta: $2M COP para aprendizaje).</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Entregables Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Primeros ingresos generados.</li>
+                                <li>Sitio web funcional y activo.</li>
+                                <li>Campaña de crowdfunding finalizada exitosamente.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fase III -->
+            <div class="timeline-item relative md:grid md:grid-cols-12 mb-16">
+                <div class="md:col-span-4 flex justify-center items-start">
+                     <div class="phase-icon w-48 h-48 bg-turistea-magenta text-white rounded-full flex flex-col justify-center items-center text-center p-4 shadow-lg">
+                        <span class="text-5xl font-black">III</span>
+                        <span class="font-bold text-lg mt-1">Profundizando Raíces</span>
+                        <span class="text-2xl mt-2">🌳</span>
+                    </div>
+                </div>
+                <div class="md:col-span-8 p-6 bg-white rounded-xl shadow-lg border border-gray-200 mt-6 md:mt-0">
+                    <h3 class="text-2xl font-bold text-turistea-magenta mb-3">Objetivo: Hito Físico y Alianzas</h3>
+                    <p class="mb-6">Con el modelo validado, es momento de anclar nuestro proyecto de forma física y simbólica en el territorio, tejiendo redes más fuertes.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Actividades Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Investigación y escritura creativa de mitos locales.</li>
+                                <li>Creación del primer mural escultórico (con capacidad para RA).</li>
+                                <li>Formalización de alianzas con comercios locales.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Entregables Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Repositorio de mitos y narrativas locales ampliado.</li>
+                                <li>Primer mural escultórico inaugurado.</li>
+                                <li>Alianzas comerciales estratégicas formalizadas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fase IV -->
+            <div class="timeline-item relative md:grid md:grid-cols-12 mb-16">
+                <div class="md:col-span-4 flex justify-center items-start">
+                     <div class="phase-icon w-48 h-48 bg-turistea-dorado text-white rounded-full flex flex-col justify-center items-center text-center p-4 shadow-lg">
+                        <span class="text-5xl font-black">IV</span>
+                        <span class="font-bold text-lg mt-1">Expansión e Innovación</span>
+                        <span class="text-2xl mt-2">✨</span>
+                    </div>
+                </div>
+                <div class="md:col-span-8 p-6 bg-white rounded-xl shadow-lg border border-gray-200 mt-6 md:mt-0">
+                    <h3 class="text-2xl font-bold text-turistea-dorado mb-3">Objetivo: Escalar a una Ruta Cultural Completa</h3>
+                    <p class="mb-6">Transformamos los puntos de interés en una red interconectada de experiencias. La ruta cobra vida.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Actividades Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Creación de nuevos murales escultóricos.</li>
+                                <li>Desarrollo de la ruta gastronómica con aliados.</li>
+                                <li>Implementación tecnológica completa (RA, Impresión 3D).</li>
+                                <li>Mantener los recorridos por el humedal como ancla del proyecto.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Entregables Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Ruta turística consolidada y diversificada.</li>
+                                <li>Experiencia mejorada con tecnología plenamente integrada.</li>
+                                <li>Aliados comerciales con oferta gastronómica de calidad.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fase V -->
+            <div class="timeline-item relative md:grid md:grid-cols-12">
+                 <div class="md:col-span-4 flex justify-center items-start">
+                     <div class="phase-icon w-48 h-48 bg-gray-800 text-white rounded-full flex flex-col justify-center items-center text-center p-4 shadow-lg">
+                        <span class="text-5xl font-black">V</span>
+                        <span class="font-bold text-lg mt-1">Institucionalización y Replicación</span>
+                        <span class="text-2xl mt-2">🌐</span>
+                    </div>
+                </div>
+                <div class="md:col-span-8 p-6 bg-white rounded-xl shadow-lg border border-gray-200 mt-6 md:mt-0">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Objetivo: Sostenibilidad y Expansión del Modelo</h3>
+                    <p class="mb-6">Este es nuestro legado. Aseguramos la autonomía de El Rincón y preparamos el terreno para llevar esta semilla a otras comunidades.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Actividades Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Diseño curricular de la Escuela de Artes Turistea (Folclore + Tech).</li>
+                                <li>Documentación y sistematización de todo el modelo piloto.</li>
+                                <li>Desarrollar la estrategia de "construir y transferir" para la replicación.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Entregables Clave:</h4>
+                            <ul class="list-disc list-inside ml-4 mt-2 text-gray-600">
+                                <li>Escuela de artes formalmente establecida.</li>
+                                <li>Modelo de replicación documentado: un plan maestro listo para escalar.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-800 text-white mt-12 py-6">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 Turistea | Juntos, estamos regenerando cultura.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
